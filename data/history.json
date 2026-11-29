@@ -193,33 +193,33 @@
   },
   {
     "date": "2026-11-29",
-    "generated_at": "2026-11-29T07:44:38Z",
+    "generated_at": "2026-11-29T20:43:42Z",
     "sha": {
-      "anyps5": "d77ab2d7a25bee3a5058c5ca7d477c5a3a3ed69e",
+      "anyps5": "1f27e2abfa57f61c340873e878664664142fc5e9",
       "kyty": "61db2f8874d4a94fd2908a87cefa973ddc48ef6e",
-      "sharpemu": "47d0821a4389a24d2cfcccaa57c6d001eab683ce"
+      "sharpemu": "ada7b290aefbb94bc4146ad731ac2d188be16162"
     },
     "counts": {
       "anyps5": {
-        "implemented": 16305,
-        "stub": 18874,
+        "implemented": 16306,
+        "stub": 18873,
         "unknown": 4149,
         "not_implemented": 34,
         "total": 39328
       },
       "kyty": {
-        "implemented": 1804,
-        "stub": 25,
+        "implemented": 1806,
+        "stub": 23,
         "unknown": 0,
         "not_implemented": 37533,
         "total": 1829
       },
       "sharpemu": {
-        "implemented": 1544,
-        "stub": 41,
+        "implemented": 1558,
+        "stub": 33,
         "unknown": 112,
-        "not_implemented": 37665,
-        "total": 1697
+        "not_implemented": 37659,
+        "total": 1703
       }
     }
   }
