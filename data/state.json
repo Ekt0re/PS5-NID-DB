@@ -1,7 +1,7 @@
 {
   "emulators": {
     "anyps5": {
-      "sha": "484b0368d32c7ff7a0b6536ff201bc4d13f33024",
+      "sha": "ceaf7b3e9393405c361787ff6877a9bf10fb948d",
       "path": "/home/runner/work/PS5-NID-DB/PS5-NID-DB/repos/AnyPS5"
     },
     "kyty": {
@@ -9,7 +9,7 @@
       "path": "/home/runner/work/PS5-NID-DB/PS5-NID-DB/repos/KytyPS5"
     },
     "sharpemu": {
-      "sha": "3b5896ee4f00f9f22af3430573613b1d516779fb",
+      "sha": "5cc44430bb8f4dc5891c8c2be32159527aa12c0a",
       "path": "/home/runner/work/PS5-NID-DB/PS5-NID-DB/repos/SharpEmu"
     }
   }
