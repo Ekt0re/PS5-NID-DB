@@ -638,5 +638,37 @@
         "total": 1753
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "generated_at": "2026-12-13T04:43:23Z",
+    "sha": {
+      "anyps5": "0b5990e299ff0c13b176a283fe282c9eb6b7d257",
+      "kyty": "d3e325159e5ce6cdb580c6f6b360430489fd0cda",
+      "sharpemu": "bea02b75d04cc9e75f39c67d6ee0f503fe8117bf"
+    },
+    "counts": {
+      "anyps5": {
+        "implemented": 17965,
+        "stub": 18185,
+        "unknown": 3909,
+        "not_implemented": 28,
+        "total": 40059
+      },
+      "kyty": {
+        "implemented": 1829,
+        "stub": 25,
+        "unknown": 0,
+        "not_implemented": 38233,
+        "total": 1854
+      },
+      "sharpemu": {
+        "implemented": 1705,
+        "stub": 37,
+        "unknown": 115,
+        "not_implemented": 38230,
+        "total": 1857
+      }
+    }
   }
 ]
