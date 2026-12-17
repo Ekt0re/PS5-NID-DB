@@ -769,16 +769,16 @@
   },
   {
     "date": "2026-12-17",
-    "generated_at": "2026-12-17T06:11:06Z",
+    "generated_at": "2026-12-17T17:58:40Z",
     "sha": {
-      "anyps5": "43eda566df35f00ca3bad1ba1c05a0fd2b47f0b1",
+      "anyps5": "4ef1c473801080dc688757a93bb988e2659a44b2",
       "kyty": "d3e325159e5ce6cdb580c6f6b360430489fd0cda",
       "sharpemu": "69cef276ae708e236074f1dbba97cf21df9a9b79"
     },
     "counts": {
       "anyps5": {
-        "implemented": 18434,
-        "stub": 17789,
+        "implemented": 18440,
+        "stub": 17783,
         "unknown": 3897,
         "not_implemented": 28,
         "total": 40120
