@@ -801,23 +801,23 @@
   },
   {
     "date": "2026-12-18",
-    "generated_at": "2026-12-18T05:39:15Z",
+    "generated_at": "2026-12-18T17:46:32Z",
     "sha": {
-      "anyps5": "3c472090ee89aaa3e7067b6592a67e7faed2620e",
+      "anyps5": "20ef3cb2014c38297bba76c116ab9ce5f1b48ae6",
       "kyty": "d3e325159e5ce6cdb580c6f6b360430489fd0cda",
-      "sharpemu": "bc74c0868a17205f6635b91434ebe9dc8a5ccd5e"
+      "sharpemu": "17c8055f76505a6cd190e87c82cc29f492c012e1"
     },
     "counts": {
       "anyps5": {
-        "implemented": 18461,
-        "stub": 17783,
+        "implemented": 18466,
+        "stub": 17778,
         "unknown": 3890,
         "not_implemented": 26,
         "total": 40134
       },
       "kyty": {
-        "implemented": 1831,
-        "stub": 23,
+        "implemented": 1830,
+        "stub": 24,
         "unknown": 0,
         "not_implemented": 38306,
         "total": 1854
