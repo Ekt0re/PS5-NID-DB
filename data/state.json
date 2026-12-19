@@ -1,7 +1,7 @@
 {
   "emulators": {
     "anyps5": {
-      "sha": "c14dd711716259f74d5fa765fb5bd093998c442a",
+      "sha": "110e05377a18a1cf7d9f8da946da32c79e7ae6a9",
       "path": "/home/runner/work/PS5-NID-DB/PS5-NID-DB/repos/AnyPS5"
     },
     "kyty": {
